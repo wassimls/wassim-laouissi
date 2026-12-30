@@ -112,7 +112,7 @@ function measure(){W=document.documentElement.clientWidth;H=innerHeight;small=W<
  if(S){if(sk.width!==Math.round(W*d)||sk.height!==Math.round(H*d)){for(const c of[sk,ln]){c.width=Math.round(W*d);c.height=Math.round(H*d)}mk.width=sk.width>>1;mk.height=sk.height>>1}else mx.clearRect(0,0,mk.width,mk.height);S.v=-1;S.auto=0;S.dirty=1;S.user.forEach(u=>stamp(...u));const R=RATIO[S.p.id+'-plan'],mh=small?H-250:H-104,mw=small?W-40:W*.62,h=Math.min(mh,mw/R);r.setProperty('--sh',h+'px');r.setProperty('--sw',h*R+'px');pc.width=h*R*d;pc.height=h*d;drawInk()}}
 let lw=0;addEventListener('resize',()=>{if(innerWidth===lw&&small)return;lw=innerWidth;measure()});lw=innerWidth;
 let ly=0;addEventListener('scroll',()=>{const y=scrollY,h=q('header')[0],lim=view==='home'?track.offsetTop+span()+H*.6:H*.7;h.classList.toggle('solid',y>lim);h.classList.toggle('off',y>lim&&y>ly+2);ly=y},{passive:true});
-$('box').onclick=()=>$('box').close();$('wa').onclick=e=>{if(!$('wa').getAttribute('href'))e.preventDefault()};
+$('box').onclick=()=>$('box').close();
 function frame(t){requestAnimationFrame(frame);M.sx=lerp(M.sx,calm?0:M.x,.06);M.sy=lerp(M.sy,calm?0:M.y,.06);
  if(view==='home'){if(scrollY<track.offsetTop+track.offsetHeight){const g=clamp((scrollY-track.offsetTop)/span())*(N-1);pos=calm?g:lerp(pos,g,.12);const c=Math.round(g);if(c!==cur&&!busy){cur=c;setFact()}arcade();if(!calm)drawDust(t);$('lamp').style.transform=`translate(${lerp(W/2,(M.sx+1)/2*W,.8)}px,${lerp(H*.5,(M.sy+1)/2*H,.7)}px)`}stones()}
  else{const y=scrollY;if(y<H)$('heroImg').style.transform=`translateY(${y*.25-H*.06}px) scale(${1+y/H*.12})`;sketch();obj();lens(t);elev();gal()}}
