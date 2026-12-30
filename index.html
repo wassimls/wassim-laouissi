@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#13243b">
+<title>وسيم لعويسي</title><meta name="description" content="وسيم لعويسي، تصميم معماري وداخلي: بيوت ومحلات ومطابخ بالمخططات والصور.">
+<link rel="preload" href="fonts/NotoKufiArabic-Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="img/casbah-door.webp" as="image"><link rel="icon" href="img/icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body class="wait">
+<header id="top"><a href="#" class="name" data-ar="وسيم لعويسي" data-fr="Wassim Laouissi"></a><nav><a href="#" data-go="riwaq" data-ar="أعمال" data-fr="Projets"></a><a href="#" data-go="about" data-ar="نبذة" data-fr="À propos"></a><a href="#" data-go="contact" data-ar="تواصل" data-fr="Contact"></a><button id="lang"></button></nav></header>
+<main id="home">
+<section id="riwaq" class="track"><div class="stage" id="stage"><div class="lamp" id="lamp"></div><canvas id="dust"></canvas>
+<div class="title"><h1><span class="up" data-ar="وسيم لعويسي" data-fr="Wassim Laouissi"></span></h1><p class="up2" data-ar="تصميم معماري وداخلي" data-fr="Dessin d’architecture et d’intérieur"></p></div>
+<div class="floor"></div><div class="arches" id="arches"></div><div class="labels" id="labels"></div>
+<div class="fact" aria-live="polite"><p id="fact"></p><button class="btn" id="enter" data-ar="ادخل المشروع" data-fr="Entrer dans le projet"></button></div>
+<div class="keys"><button id="prev" data-la="المشروع السابق" data-lf="Projet précédent"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="next" data-la="المشروع التالي" data-lf="Projet suivant"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
+</div></section>
+<section id="about"><div class="in"><h2 class="rise" data-ar="أرسم المشروع حتى تراه قبل أن يُبنى" data-fr="Je dessine le projet pour que vous le voyiez avant le chantier"></h2>
+<div class="bio rise"><p data-ar="أنا وسيم لعويسي، من قالمة، تقني سامي في الهندسة المعمارية. عملت أكثر من ثلاث سنوات في مكتب دراسات، منها سنتان ونصف في التمهين. أعمل عن بعد: أستلم القياسات، وأسلّم المخططات والصور." data-fr="Je suis Wassim Laouissi, de Guelma, technicien supérieur en architecture. J’ai travaillé plus de trois ans dans un bureau d’études, dont deux ans et demi en apprentissage. Je travaille à distance : vous envoyez les mesures, je livre les plans et les images."></p>
+<dl><div><dt data-ar="الدراسة" data-fr="Formation"></dt><dd data-ar="الأول في دفعته" data-fr="Major de promotion"></dd></div><div><dt data-ar="أولمبياد المهن 2025" data-fr="Olympiades des métiers 2025"></dt><dd data-ar="ميدالية ذهبية، المستوى المحلي" data-fr="Médaille d’or, niveau local"></dd></div><div><dt data-ar="الأدوات" data-fr="Outils"></dt><dd>AutoCAD, SketchUp, Blender</dd></div><div><dt data-ar="اللغات" data-fr="Langues"></dt><dd data-ar="العربية، والإنجليزية، والفرنسية" data-fr="Arabe, anglais, français"></dd></div></dl></div></div>
+<div class="build" id="build"><div class="pin"><h2 data-ar="كل حجر خدمة" data-fr="Chaque pierre est un service"></h2><div class="bigarch"><svg id="stones" viewBox="0 0 1000 560"></svg><div class="say"><b id="sayT"></b><p id="sayP"></p></div></div></div></div></section>
+<section id="contact"><div class="in"><h2 class="rise" data-ar="عندك مكان تريد أن تراه؟" data-fr="Vous avez un lieu à imaginer ?"></h2><p class="rise" data-ar="أرسل القياسات وصورة للمكان، ونبدأ من هناك." data-fr="Envoyez les mesures et une photo du lieu, et on commence."></p><a class="btn big" id="wa" data-ar="راسلني على واتساب" data-fr="Écrivez-moi sur WhatsApp"></a></div><div class="row" id="row" aria-hidden="true"></div></section>
+</main>
+<main id="project" hidden>
+<section class="hero" id="hero"><img id="heroImg" alt=""><div class="shade"></div><div class="ht"><h1><span class="up" id="pT"></span></h1><p class="up2" id="pS"></p></div></section>
+<section class="track" id="sketch"><div class="pin"><img id="skImg" alt=""><canvas id="sk"></canvas><p class="tip" data-ar="مرّر يدك على الرسم ولوّنه" data-fr="Passez la main sur le dessin pour le colorer"></p></div></section>
+<section class="idea"><div class="in"><div class="tx rise"><h2 id="iT"></h2><p id="iP"></p><dl id="iD"></dl></div><div class="obj" id="obj"><img id="objImg" alt=""></div></div></section>
+<section class="track" id="lens"><div class="pin"><div class="tx"><h2 data-ar="المخطط" data-fr="Le plan"></h2><p id="lP"></p><div class="tools"><button class="btn" id="penB" data-ar="ارسم فكرتك" data-fr="Dessiner mon idée"></button><button class="btn line" id="undo" hidden data-ar="تراجع" data-fr="Annuler"></button><button class="btn line" id="save" hidden data-ar="احفظ الرسم" data-fr="Enregistrer"></button></div></div><div class="sheet" id="sheet"><img id="lA" alt=""><img id="lB" alt=""><i class="ringl" id="ringl"></i><canvas id="pen"></canvas></div></div></section>
+<section class="track" id="elev"><div class="pin"><h2 id="eT"></h2><div class="cut" id="cut"><img class="g" alt=""><img class="c" alt=""><i></i></div></div></section>
+<section class="track" id="gal"><div class="pin"><div class="strip" id="strip"></div></div></section>
+<section class="after"><div class="in"><a class="btn line" id="pdf" download></a><p data-ar="المشروع التالي" data-fr="Projet suivant"></p><button id="nx"><span class="nw"><img id="nxI" alt=""></span><b id="nxT"></b></button></div></section>
+</main>
+<div id="cur" aria-hidden="true"><span></span></div><dialog id="box"><img alt=""><button class="btn" data-ar="أغلق" data-fr="Fermer"></button></dialog>
+<script src="lib/gsap.min.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
